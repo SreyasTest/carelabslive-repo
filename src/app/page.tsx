@@ -1,0 +1,13 @@
+import React from 'react'
+
+const page = () => {
+  return (
+    <div>
+      <div className="home w-full h-screen bg-blue-900 flex items-center justify-center">
+        <h1 className='text-7xl text-white'>Home Page</h1>
+      </div>
+    </div>
+  )
+}
+
+export default page
